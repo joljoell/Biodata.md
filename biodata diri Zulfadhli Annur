@@ -1,0 +1,12 @@
+/**
+ *
+ * @author ijoell
+ */
+public class TUGAS1 {
+
+    public static void main(String[] args) {
+        System.out.println("Nama: Zulfadhli Annur");
+        System.out.println("NIM :250605110218");
+        System.out.println("Kelompok: Telyra");
+    }
+}
